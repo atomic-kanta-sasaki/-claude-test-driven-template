@@ -127,7 +127,7 @@ describe('割引計算機能', () => {
       const price = 1000;
 
       // Act (When): クーポンなしで計算
-      const result = calculateDiscountedPrice(price);
+      const result = calculateDiscountedPrice(price, '');
 
       // Assert (Then): 割引なし、価格1000円
       expect(result.originalPrice).toBe(1000);
@@ -161,7 +161,7 @@ describe('割引計算機能', () => {
       const price = 0;
 
       // Act (When): クーポンなしで計算
-      const result = calculateDiscountedPrice(price);
+      const result = calculateDiscountedPrice(price, '');
 
       // Assert (Then): 割引後価格0円
       expect(result.originalPrice).toBe(0);

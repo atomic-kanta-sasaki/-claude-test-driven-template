@@ -65,7 +65,7 @@ test.describe("税金計算機能 結合テスト", () => {
     await page.click('button:has-text("計算する")');
 
     // Then: エラーメッセージが表示される
-    await expect(page.locator('[role="alert"]')).toContainText(
+    await expect(page.locator('#price-error')).toContainText(
       "価格は0以上の数値を入力してください"
     );
   });
@@ -81,7 +81,7 @@ test.describe("税金計算機能 結合テスト", () => {
     await page.click('button:has-text("計算する")');
 
     // Then: エラーメッセージが表示される
-    await expect(page.locator('[role="alert"]')).toContainText(
+    await expect(page.locator('#price-error')).toContainText(
       "数値を入力してください"
     );
   });
